@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Orchard Orbit - Free Online Ring Farm Idle Game</title>
+
+<!-- ==================== Open Graph / Twitter Card（社媒富媒体预览） ==================== -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pipygames.com" />
+<meta property="og:title" content="Orchard Orbit - Tap the Ring, Grow the Orchard" />
+<meta property="og:description" content="A floating ring farm you tap, water and prestige. 30 beds on three rings, 8 original crops, helper bots that keep picking while you are away. Free to play, no download." />
+<meta property="og:image" content="https://pipygames.com/games/orchard-orbit/assets/images/og-cover.jpg" />
+<meta property="og:image:secure_url" content="https://pipygames.com/games/orchard-orbit/assets/images/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A floating ring orchard terrace with three bots watering eight kinds of cartoon crops around a stone well" />
+<meta property="og:url" content="https://pipygames.com" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Orchard Orbit - Free Online Ring Farm Idle Game" />
+<meta name="twitter:description" content="Tap ripe beds, water growing ones, hire bots and prestige into a new season for permanent sun medals. Free idle farm in your browser." />
+<meta name="twitter:image" content="https://pipygames.com/games/orchard-orbit/assets/images/og-cover.jpg" />
+<meta name="description" content="Orchard Orbit is a free online idle farm game: a floating terrace with 30 planting beds on three rings. Tap glowing beds to harvest, water growing crops to cut the timer, buy beds, unlock 8 crop species with seed vouchers, hire helper bots for offline earnings and prestige into a new season for sun medals. Plays in any browser on desktop and mobile." />
+<meta name="keywords" content="idle game, clicker farm, ring farm, crop growing, offline earnings, prestige, helper bots, free online game, browser game, no download" />
+
+<!-- importmap：ES Module 规范（当前全部走相对路径，映射表留空占位） -->
+<script type="importmap">
+{
+  "imports": {}
+}
+</script>
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png" />
+<link rel="apple-touch-icon" href="assets/images/icon-192.png" />
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <!-- UI 根层（HUD / 商店面板 / 弹框 / 引导条由 src/ui/ui.js 构建） -->
+  <div id="ui-root"></div>
+
+  <!-- 开屏（站点品牌 + 原创作物旋转环 + 真实加载进度，由 src/main.js 填充） -->
+  <div id="splash"></div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

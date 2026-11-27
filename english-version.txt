@@ -1,0 +1,27 @@
+Orchard Orbit — Game Info (English)
+===================================
+
+Title:
+Orchard Orbit — Ring Farm Idle & Clicker
+
+Category:
+Casual (Idle Game · Clicker · Farm & Growing · Incremental · 2D Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Casual, Idle Game, Clicker, Farm Game, Incremental, Offline Earnings, 2D Cartoon, Single-player, Cozy Game, Family Friendly, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Touch Controls, Mouse Controls
+
+Short Description:
+Orchard Orbit is a cozy ring-farm idle clicker that runs straight in your browser. A floating orchard island carries 30 planting beds on three concentric terraces. Tap a glowing ripe plot to harvest, tap a growing plot to water it, tap an empty plot to plant the crop you picked in the shop. Earn leaf-coins, unlock eight original crops, hire drone, bee and hopper helper bots that auto-harvest and pay you offline income, pop the x2 boost, and reset into a New Season for sun medals. No energy, no timers that block you. Free, no download.
+
+How to Play:
+The whole game fits on one floating island. It sits in the middle of the sky, carved into three concentric terraces, and on those terraces are 30 planting beds. Every bed is in one of three states: empty, growing, or ripe. That's the entire interface — no menus you have to learn, no energy bar that says "come back tomorrow."
+
+Tap a ripe bed and you harvest it at once; it immediately starts regrowing. Tap a growing bed and you water it, and every watering shaves a chunk off the remaining grow time. Tap an empty bed and you plant whatever crop you currently have selected in the shop panel. That's the loop: pick a bed, tap it, watch the leaf-coins add up.
+
+Leaves are the soft currency. Spend them on new beds (you start with a subset of the 30 unlocked), on crop upgrades, and on helper bots. The shop rotates through eight original crop tiers — you unlock the later ones with seed vouchers earned through play, not cash. Each crop has its own grow time, leaf yield and upgrade track, so a slow-burn high-yield crop eventually beats a fast tiny one.
+
+Helper bots are the real engine. You can hire drones, bees and hoppers, and each one auto-harvests a bed on its own schedule. They are also the only source of offline income — close the tab, come back later, and the bots have been working while you were gone. That's the idle part: the farm runs whether you are tapping or not.
+
+On top of the loop sit a few side systems that keep a session interesting. Gift chests land on the island and crack open for a bonus. The x2 boost doubles everything for a short window. Leveling up grants a permanent yield bonus for the current season. When a season starts to feel slow, you can reset into a New Season, which wipes your progress in exchange for sun medals — and those medals buy four permanent perks in the medal shop.
+
+There's no energy, no countdown that locks you out, no paywall. A session is thirty seconds or an afternoon, whichever you want. The art is cozy cartoon: a floating orchard, soft leaves, friendly helper bots, warm sky. Free, no install, no login. Tap a ripe bed. Water a growing one. Let the bots work.
